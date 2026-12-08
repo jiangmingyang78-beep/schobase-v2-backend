@@ -21,6 +21,8 @@ Use Node.js 22.12 or later in the 22.x series, or Node.js 24 or later, and have 
    npx prisma migrate deploy --config prisma7.config.ts
    ```
 
+   Keep the `prisma generate` step: `migrate deploy` does not generate Prisma Client.
+
 4. Start the server:
 
    ```sh
