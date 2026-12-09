@@ -326,7 +326,7 @@
 
 - `GET /api/notifications` - Get notifications for the authenticated user.
   **Role:** Authenticated user
-  **Query params:** `page` (optional), `limit` (optional), `unreadOnly` (optional, `true|false`)
+  **Query params:** `page` (default `1`), `limit` (default `10`), `unreadOnly` (set to `true` to return only unread notifications; otherwise includes read and unread).
 
 - `GET /api/notifications/unread-count` - Get unread notification count for the authenticated user.
   **Role:** Authenticated user
