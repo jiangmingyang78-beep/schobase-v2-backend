@@ -50,7 +50,7 @@ Authentication endpoints may return HTTP 429 with `Retry-After` and `X-RateLimit
 
 - `GET /api/schools` - Get all schools.
   **Role:** Admin
-  **Query params:** `page` (optional), `limit` (optional), `search` (optional; case-insensitive substring match on school name or address)
+  **Query params:** `page` (optional), `limit` (optional; defaults to `10`; values above `100` are capped at `100`), `search` (optional; case-insensitive substring match on school name or address)
 
 - `GET /api/schools/:id` - Get school information by ID.
   **Role:** Admin, School Admin, Teacher, Student
